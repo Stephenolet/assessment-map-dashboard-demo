@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Assessment Map Dashboard, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Map dashboard for household assessment results that groups locations into grid cells and hides small counts before any data reaches the browser. Includes data preparation, a Flask server, an offline web map, maps of user-drawn areas and a report map generator. The place, households and services are fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "geospatial dashboard",
+    "vulnerability assessment",
+    "statistical disclosure control",
+    "data visualisation",
+    "Flask"
+  ]
+}

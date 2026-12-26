@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assessment map dashboard, synthetic demo</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Assessment map</h1>
+  <p>Fictional data. Each square is a group of households, never a single home.</p>
+</header>
+<main>
+  <section class="panel" aria-label="Map controls">
+    <label for="measure">Show</label>
+    <select id="measure"></select>
+    <label for="site">Site</label>
+    <select id="site"><option value="">All sites</option></select>
+    <fieldset>
+      <legend>Services on the map</legend>
+      <div id="services"></div>
+    </fieldset>
+    <h2 id="legend-title"></h2>
+    <ul id="legend"></ul>
+    <h2>Make a report map</h2>
+    <button id="download" type="button">Download this map</button>
+    <button id="draw" type="button" aria-pressed="false">Draw an area</button>
+    <div id="draw-tools" hidden>
+      <p>Click the map to add corners, then make the map.</p>
+      <button id="finish" type="button">Make map of area</button>
+      <button id="undo" type="button">Undo last corner</button>
+      <button id="cancel" type="button">Cancel</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+  <section class="map" aria-label="Map">
+    <div class="zoom">
+      <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+      <button id="zoom-out" type="button" aria-label="Zoom out">&minus;</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <svg id="map" role="img" aria-label="Map of grid cells by site"></svg>
+    <div id="tip" hidden></div>
+  </section>
+  <section class="table" aria-label="Summary table">
+    <h2 id="table-title"></h2>
+    <div class="scroll"><table><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
